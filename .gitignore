@@ -1,0 +1,11 @@
+# Ignore editor folders
+.vscode/
+.idea/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# If you have an uploads directory, you might want to ignore user uploads, but keep the folder
+# uploads/*
+# !uploads/default.png
